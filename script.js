@@ -1,5 +1,4 @@
-console.log("script started");
-
+console.log("scripty started");
 // Get the elements we need
 let currentImage = document.getElementById("currentImage");
 let factBox = document.getElementById("factBox");
@@ -23,3 +22,9 @@ let slideData = [
         question: "What do you think about this?"
     }
 ];
+
+
+function goHome() {
+    // What happens when home button is clicked
+    alert("Going to home page!");
+}
